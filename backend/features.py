@@ -1,6 +1,6 @@
 """
 features.py
-Extracts 8 lexical/structural features from a raw URL string.
+Extracts 14 lexical/structural features from a raw URL string.
 No network calls (no DNS, no WHOIS, no HTTP requests) — everything is
 derived from the URL text alone, so this runs instantly and works offline.
 These are the same feature definitions used to label the training dataset

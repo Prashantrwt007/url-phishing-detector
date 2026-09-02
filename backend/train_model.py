@@ -1,8 +1,10 @@
 """
 train_model.py
-Trains a RandomForestClassifier on dataset.csv (10,000 URLs, 5,000
-phishing / 5,000 legitimate, 8 lexical/structural features) and saves
-the trained model to model.joblib.
+Trains a RandomForestClassifier on dataset.csv (18,000 URLs: 5,000
+phishing / 13,000 legitimate [5,000 original + 13,000 augmented from
+a top-1M domain list to fix a sampling bias -- see README], 14
+lexical/structural features) and saves the trained model to
+model.joblib.
 
 Dataset provenance: derived from the widely-used UCI "Phishing Websites"
 lexical feature set (phishing URLs from PhishTank, legitimate URLs from
